@@ -1,0 +1,5 @@
+the-page.feature.md
+keyboard.feature.md
+touch-controls.feature.md
+high-score.feature.md
+game-speed.feature.md

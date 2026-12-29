@@ -154,5 +154,44 @@ means the app's first save of your file is a zero diff:
 
 ## Conventions in this repo
 
-Add this project's own conventions below: the vocabulary, the roles, the
-systems a scenario may name, the folder each area's features go in.
+These are the specifications of Bit-Bat, a browser remake of a 1980s DOS
+cave shooter. The code is in `../bit-bat` (github.com/SpecDriven/bit-bat).
+
+Folders, in the order of `specs/folder-order.txt`:
+
+| Folder | Holds |
+| --- | --- |
+| `specs/screens/` | The screens around the game and the text on them: title, instructions, status lines, pause, game over. |
+| `specs/gameplay/` | The rules of the game: the cave, the gun, bats, bombs, spiders, blobs, scoring, losing a gun, levels. |
+| `specs/display-and-sound/` | How the game is drawn and what it sounds like. |
+| `specs/browser/` | What the game needs from a browser: the page, keyboard, touch, stored high score, timing. |
+
+Vocabulary:
+
+- **the player** is the only role. Scenarios say what the player sees and
+  does, not what the code does.
+- **the gun** is the player's piece; **GUNS** is the number on the status
+  line, the guns in the rack, not counting the one on the floor.
+- **the cave** is the playfield; **rock**, **the roof**, **the floor**,
+  **stalactite** and **glint** name its parts. Enemies are **bats**,
+  **bombs**, **spiders** and **blobs**.
+- Positions are pixels of the 320 by 200 screen: **column** 0 to 319 from
+  the left, **row** 0 to 199 from the top. Text positions are rows and
+  columns of the 40 by 25 text grid, and say so.
+- Time is in seconds; a **tick** is a sixtieth of a second.
+- A **cue** is a sound the game asks for: start, shoot, bat-hit, big-hit,
+  gun-lost, level-up, extra-gun, game-over.
+- Keys are named as on the keyboard: the space bar, Return, Ins, Del, ←, →.
+- Text shown on screen is quoted exactly, capitals included.
+
+Tests: every scenario ends with the tests that automate it, and every test
+in `../bit-bat/test/` is linked from at least one scenario. A link names the
+test by its title, for a parameterised test by its pattern, and anchors the
+line of its `it(` call:
+`[test: <title> : https://github.com/SpecDriven/bit-bat/blob/main/test/<file>#L<line> ]`.
+When a test moves, re-anchor its links.
+
+Screenshots: the pictures of game screens are drawn by the game's own
+renderer, with `npm run spec-screenshots` in `../bit-bat`; the two of the
+whole page (`browser-page-…`, `touch-controls-…`) were taken in a browser.
+Stored names end in the first eight hex digits of the file's SHA-256.
