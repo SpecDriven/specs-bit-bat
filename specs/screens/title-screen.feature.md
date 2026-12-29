@@ -46,7 +46,7 @@ The first screen the player sees, and the one every exit leads back to. It is dr
 - **When** the title screen is shown
 - **Then** "HIGH SCORE 48210" is shown between the remake line and "PRESS ANY KEY"
 
-![The title screen with a high score](/.images/title-screen-high-score-markup-d859d191.png)
+![The title screen with a high score](/.images/title-screen-high-score-166eba7a.png)
 
 [test: shows the high score once there is one : https://github.com/SpecDriven/bit-bat/blob/main/test/Screens.test.ts#L33 ]
 [test: shows the stored high score from the first frame : https://github.com/SpecDriven/bit-bat/blob/main/test/App.test.ts#L324 ]
