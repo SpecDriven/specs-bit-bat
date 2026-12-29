@@ -40,7 +40,7 @@ The first screen the player sees, and the one every exit leads back to. It is dr
 
 [test: the title moves on by itself : https://github.com/SpecDriven/bit-bat/blob/main/test/App.test.ts#L36 ]
 
-## S5: The title shows the high score once there is one @v1 [proposed]
+## S5: The title shows the high score once there is one @v1 [published]
 
 - **Given** a high score of 48210
 - **When** the title screen is shown
